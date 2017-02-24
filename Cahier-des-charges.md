@@ -1,10 +1,8 @@
-# Cahier des charges
-
 Le présent document fait office de cahier des charges du projet effectué dans le cadre du cours de Java Enterprise Edition, cours dispensé lors de la 3e année de Bachelor en informatique section « développement logiciel et multimédia » de la HE-ARC à Neuchâtel.
 
 Échéance : mai 2017
 
-## Description du projet
+# Description du projet
 
 Le projet consiste à fournir une plateforme à l’utilisateur afin qu’il puisse gérer ses listes de tâches à effectuer, communément appelée “Todo list”. Les tâches sont privées à l’utilisateur. 
 
@@ -33,7 +31,8 @@ En supplément si le temps le permet :
 * Créer des catégories pour regrouper les tâches.
 * Créer des groupes et en faire partie.
 
-## Base de données
+# Base de données
+
 Voici les première idées concernant la structure de la base de données:
 
 Users
@@ -55,7 +54,7 @@ Lists
 * user_id: integer, foreign key
 * created_at: date
 
-## Idée de technologies à utiliser
+# Idée de technologies à utiliser
 
 Les technologies suivantes pourraient être intéressantes à utiliser si on sépare l’application en deux parties (frontend et backend):
 * React (à voir si utilisable avec Selenium)
