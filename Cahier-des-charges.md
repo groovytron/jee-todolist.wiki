@@ -31,29 +31,6 @@ En supplément si le temps le permet :
 * Créer des catégories pour regrouper les tâches.
 * Créer des groupes et en faire partie.
 
-# Base de données
-
-Voici les première idées concernant la structure de la base de données:
-
-Users
-* id: integer, primary key
-* name: varchar
-* password: varchar
-
-Tasks
-* id: integer, primary key
-* name : varchar
-* description: text
-* deadline: date
-* created_at: date
-* done_at: date
-* list_id: integer, foreign key on Users
-
-Lists
-* id: integer, primary key
-* user_id: integer, foreign key
-* created_at: date
-
 # Idée de technologies à utiliser
 
 Les technologies suivantes pourraient être intéressantes à utiliser si on sépare l’application en deux parties (frontend et backend):
