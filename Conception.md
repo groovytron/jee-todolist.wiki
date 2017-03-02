@@ -20,3 +20,6 @@ Lists
 * id: integer, primary key
 * user_id: integer, foreign key
 * created_at: date
+
+
+![bdd](https://cloud.githubusercontent.com/assets/16474875/23513396/279fed90-ff64-11e6-8eca-3b536d52b018.jpg)
