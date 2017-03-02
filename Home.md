@@ -7,7 +7,7 @@
 ## Tests avec Selenium
 
 * [Selenium Java Tutorial](https://www.airpair.com/selenium/posts/selenium-tutorial-with-java)
-* [Testing Bot Selenium Java Tutorial](https://testingbot.com/support/getting-started/java.html)
+* [Run Selenium Tests With Java](https://testingbot.com/support/getting-started/java.html)
 
 
 
