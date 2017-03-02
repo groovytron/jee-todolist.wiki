@@ -10,5 +10,9 @@
 * [Run Selenium Tests With Java](https://testingbot.com/support/getting-started/java.html)
 * [Selenium Tutorial](https://blog.udemy.com/selenium-ide-tutorial/)
 
+## IntelliJ Java Enterprise Edition Setup
+
+* [IntelliJ Java Enterprise Edition configuration and tutorial](https://www.jetbrains.com/help/idea/2016.3/developing-a-java-ee-application.html)
+
 
 
