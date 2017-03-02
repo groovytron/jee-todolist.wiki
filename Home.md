@@ -4,5 +4,9 @@
 
 [Conception](https://github.com/groovytron/jee-todolist/wiki/Conception)
 
+## Tests avec Selenium
+
+* [Selenium Java Tutorial](https://www.airpair.com/selenium/posts/selenium-tutorial-with-java)
+
 
 
