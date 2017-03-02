@@ -8,6 +8,7 @@
 
 * [Selenium Java Tutorial](https://www.airpair.com/selenium/posts/selenium-tutorial-with-java)
 * [Run Selenium Tests With Java](https://testingbot.com/support/getting-started/java.html)
+* [Selenium Tutorial](https://blog.udemy.com/selenium-ide-tutorial/)
 
 
 
