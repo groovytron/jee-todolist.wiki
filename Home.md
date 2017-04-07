@@ -14,5 +14,9 @@
 
 * [IntelliJ Java Enterprise Edition configuration and tutorial](https://www.jetbrains.com/help/idea/2016.3/developing-a-java-ee-application.html)
 
+## Database realm setup
+
+* [Database realm configuration](http://www.pm-consultant.fr/en/blog_des_ti/jee/configurer_un_realm_mysql_dans_glassfish)
+
 
 
